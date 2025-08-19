@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Navbar</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-color: blue;
+            --link-color: #18f3ce;
+        }
+
+        .navbar-container {
+            background-color: var(--primary-color);
+            padding: 1rem;
+        }
+
+        .navbar {
+            position: fixed;
+            top: 0px;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            list-style: none;
+        }
+
+        .navbar li {
+            font-size: 1.2rem;
+        }
+
+        .navbar a {
+            color: var(--link-color);
+            text-decoration: none;
+            padding: 0.5rem 1rem;
+            transition: color 0.3s ease;
+        }
+
+        .navbar a:hover {
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="navbar-container">
+        <ul class="navbar">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+            <li><a href="#login">Login</a></li>
+        </ul>
+    </div>
+</body>
+
+</html>

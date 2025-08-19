@@ -1,0 +1,18 @@
+  /*@import "tailwindcss";*/  
+
+.card{
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  padding: 10px;
+
+}
+.card-tems{
+  border: 2px solid black;
+  max-width: 30vw;
+  background-color: antiquewhite;
+}
+
+.card-tems,h1{
+  font-size: 20px;
+}

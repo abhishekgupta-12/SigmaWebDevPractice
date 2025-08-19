@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .card {
+            display: flex;
+            border: 2px solid black;
+            width: 1000px;
+            margin: 5px;
+            align-items: center;
+            padding: 12px;
+        }
+
+        .img img {
+            width: 200px;
+        }
+
+        .text h1,
+        p {
+            padding: 2px 0px;
+        }
+        .img 
+        {
+            position: relative;
+        }
+        .img .capsule{
+            position: absolute;
+            bottom: 4px;
+            z-index: 10;
+            right: 4px;
+            background-color: #242020;
+            opacity: 0.9;
+            color: white;
+            padding: 3px;
+            font-size: 14px;
+            border-radius: 3px;
+            
+        }
+        .capsule{
+            width: 30px;
+            height: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="card">
+            <div class="img">
+                <img src="https://i.ytimg.com/vi/tVzUXW6siu0/hqdefault.jpg?sqp=-oaymwEmCKgBEF5IWvKriqkDGQgBFQAAiEIYAdgBAeIBCggYEAIYBjgBQAE=&rs=AOn4CLB6VzxANxt3dHm91HW9lLfDlxvmuA"
+                    alt="">
+                    <div class="capsule">
+                        <p>31:50</p>
+                    </div>
+            </div>
+            <div class="text">
+                <h2>Your First HTML Website | Sigma Web Development Course - Tutorial #2</h2>
+                <p>CodeWithHarry .27k views .2 Months ago</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

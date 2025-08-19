@@ -1,0 +1,11 @@
+.navbar,ul{
+    display: flex;
+    gap: 30px;
+}
+.navbar{
+    padding: 30px;
+    background-color: aqua;
+}
+li{
+    list-style: none;
+}

@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simmu</title>
+    
+</head>
+<style>
+    *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    
+}
+.print-area
+{
+    max-width: 80%;
+    margin:0px auto ;
+}
+.print-area .header{
+    width: 100%;
+    height: 150px;
+    background-color: rgb(40, 96, 96);
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+.header img{
+    width: 200px;
+    height: 200px;
+    border-top-right-radius: 70px;
+    border-top-left-radius: 70px;
+    position: absolute;
+    top:20px ;
+    left: 110px;
+    border: 5px solid white;
+    box-shadow: 3px 3px 10px gray;
+    transition: .5s;
+    user-select: none;
+}
+.header-text
+{
+    color: white;
+    width: 60%;
+    margin-left: auto;
+}
+.header-text h1{
+    font-size: 50px;
+    font-weight: normal;
+}
+.header-text p{
+    font-size: 20px;
+    color: lightgray;
+}
+.content
+{
+    display: flex;
+    flex-wrap: wrap;
+}
+.left-area
+{
+   margin-left: 135px;
+    width: 30%;
+    background-color: rgb(249, 232, 210);
+    text-align: center;
+   
+}
+.left-area .contact
+{
+    margin-top:50px;
+    padding: 30px 0;
+
+}
+.contact h4{
+    font-size: 30px;
+    font-weight: normal;
+    margin: 20px 0;
+}
+.contact h5{
+    font-size: 18px;
+    margin:10px 0;
+}
+.contact p
+{
+    font-size: 17px;
+}
+.skills{
+    margin-top: 20px;
+}
+.skills h1{
+    font-size: 30px;
+    font-weight: normal;
+}
+.ak {
+    display: flex;
+    align-items: center;
+    flex-direction: column;  
+    margin: 10px;
+}
+.ak li 
+{
+    padding: 5px;
+}
+.cretification h1
+{
+    font-size: 25px;
+    font-weight: normal;
+    margin: 20px 0;
+}
+.membership h1{
+    font-size: 25px;
+    font-weight: normal;
+    margin: 20px 0;
+}
+
+.rigt-area
+{
+    width: 50.2%;
+    padding: 50px;
+    background-color:rgb(249, 232, 210)
+}
+.profrssion h1{
+    font-size: 30px;
+    font-weight: normal;
+    padding-left: 50px;
+    
+}
+.profrssion h2{
+    margin-top: 10px;
+    font-size: 20px;
+    font-weight: normal;
+}
+.profrssion h3{
+    font-size: 15px;
+    font-weight: normal; 
+}
+.profrssion h2 span{
+    margin-left: 100px;
+       border: 1px solid rgb(23, 22, 22);
+    border-radius: 40%;
+    background-color:rgb(40, 96, 96);
+    color: white;
+}
+#ak span
+{
+  margin-left: 255px;
+}
+.exprience h1
+{
+    font-size: 30px;
+    font-weight: normal;
+    padding-left: 50px;
+}
+.hobi h1
+{
+    font-size: 30px;
+    font-weight: normal;
+    padding-left: 50px;
+}
+.hobi ul li{
+    font-size: 20px;
+    margin: 20px;
+}
+</style>
+<body>
+    <div class="print-area">
+        <div class="header">
+            <img src="bg.jpg" alt="">
+    
+            <div class="header-text">
+                <h1>SIMRAN KUMARI</h1>
+                <P>Web developer</P>
+
+            </div>
+        </div>
+    </div>
+    <div class="content">
+        <div class="left-area">
+            <div class="contact">
+                <hr>
+                <h4>CONTACT</h4>
+                
+                <h5>Phone</h5>
+                <p>12345678910</p>
+                <h5>Email</h5>
+                <p>simrankumari.122438@marwadiuniversity.ac.in</p>
+                <h5>Home</h5>
+                <p>Patna Bihar</p>
+            </div>
+            <hr>
+            <div class="skills">
+                <h1>SKILLS</h1>
+                <div class="ak">
+                  <ul >
+                    <li>C Programing</li>
+                    <li> Java Programing</li>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                  </ul>
+                </div>
+                <hr>
+            </div>
+            <div class="cretification">
+                <h1>CRETIFICATION</h1>
+                <p>Java Programing </p>
+            </div>
+            <hr>
+            <div class="membership">
+                <h1>MEMBERSHIP</h1>
+            
+                <p>Robotic Club Mamber </p>
+            </div>
+        </div>
+        <div class="rigt-area">
+            <div class="profrssion">
+                <h1>PROFESSIONAL SUMMARY</h1>
+                <hr>
+                <ul>
+                    <br>
+                    <li>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Mollitia, debitis.</li><br>
+                    <li>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quod, deleniti.</li><br>
+                    <li>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Exercitationem, error!</li><br>
+                </ul>
+                <h1>EDUCATION</h1>
+                <hr>
+                <h2>B.tech(Computer Science Engineering)[Sem-3] <span>2024</span></h2>
+                <h3>Marwadi University</h3><br>
+                <h2 id="ak">Intermediate of Science(12th) <span>2022</span></h2>
+                <h3>Patna Womens collage</h3>
+            </div>
+            <br>
+         
+            <div class="exprience">
+                <h1>EXPERIENCE</h1><hr><br>
+                <p>I have exprience many programing languages Example c, java ,python and others programing languages and currently i am learing Web devlopment in collage and i have work my project related to the development using HTML, CSS and JavaScript</p>
+            </div>
+            <br>
+            <div class="hobi">
+                <h1>HOBBY</h1><hr><br>
+                <ul>
+                    <li>Drawing</li>
+                    <li>Art and  craft</li>
+                    <li>Travling</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <script src="all.min.js"></script>
+</body>
+</html>

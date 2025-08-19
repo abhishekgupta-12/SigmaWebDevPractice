@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        :root {
+            --primary-color: rgb(17, 166, 230);
+            --secadary-color: rgb(184, 231, 16);
+            --first:red;
+            --secand:rgb(242, 140, 242);
+            --thired:rgb(18, 147, 190);
+            --fourth:pink;
+        }
+        .main
+        {
+            margin: 0px;
+        }
+        .hadder
+        {
+            position: sticky;
+            top: 0px;
+            height:100px;
+            background-color: var(--primary-color);
+            border-radius: 10px;
+           
+        }
+        .nav {
+            padding-top: 30px;
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: space-around;
+        }
+        .nav li{
+            display: inline;
+            padding-top: 35px;
+        }
+        li a{
+            text-decoration: none;
+            color: var(--secadary-color);
+            font-size:30px;
+        }
+       .block1{
+        width: 400px;
+        height: 400px;
+        background-color: var(--first);
+        margin-top: 20px;
+        margin-bottom: 60px;
+        text-align: center;
+        
+       }
+       .block2{
+        width: 400px;
+        height: 400px;
+        background-color: var(--first);
+        margin-top: 20px;  
+        margin-bottom: 60px;
+        text-align: center; 
+        margin-left: 20px;
+       }
+       .second{
+        background-color: var(--fourth);
+        display: flex;
+        flex-direction: row;
+        justify-content:center;
+       }
+       .thired
+       {
+        height: 200px;
+        width: auto ;
+        text-align: center;
+        background-color: var(--secand);
+        border-radius: 20px;
+       }
+       .fixed
+       {
+        position:fixed;
+        bottom: 100px;
+        right: 100px;
+       }
+       .fixed img{
+        width: 80px;
+        height: 80px;
+        border-radius: 20px;
+       }
+    </style>
+</head>
+
+<body>
+    <div class="main">
+        <div class="hadder">
+            <nav>
+                <ul class="nav">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                    <li><a href="#login">Login</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="second">
+            <div class="block1">
+                  <h1>
+                    Welcome to Abhi blog
+                  </h1>
+            </div>
+            <div class="block2">
+                <h1>
+                    Welcome to Abhishek Gupta Research
+                </h1>
+            </div>
+            <div class="fixed">
+                <img src="img1.jpg" alt="">
+            </div>
+        </div>
+        <div class="thired">
+            <div class="data">
+                <h1>hello Welcome to abhishek blog</h1>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Eius exercitationem perferendis ipsam animi eligendi assumenda illum laudantium doloribus vero iste ipsum, dicta voluptatum placeat deserunt amet, esse, reiciendis illo ut! Molestiae fuga architecto aspernatur consequuntur! Neque dolorem earum odit aliquid!
+                </p>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
